@@ -1,0 +1,171 @@
+body{
+    margin: 0;
+}
+.navbar{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 40px;
+    background: #111;
+    color: white;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+.nav-links a{
+    font-weight: bold;
+    text-decoration: none;
+    color: white  
+}
+.logo{
+    font-size: 24px;
+
+}
+.hero{
+    height: 90vh;
+    background: 
+    linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url("scent 7.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+   
+}
+.hero h1{
+    font-weight: bold;
+    font-size: 40px;
+    margin-left: 28px;
+ 
+}
+.hero p{  
+    margin-left: 30px;
+}
+
+.hero button{
+    padding: 5px;
+    background: blue;
+    color: white;
+    border: none;
+    position: fixed;
+    bottom: 25px;
+    z-index: 1000;
+    border-radius: 8px;
+}
+.hero button:hover{
+    background: black;
+    transition: 2s;
+    
+}
+.features{
+    padding: 60px 40px;
+    text-align: center;
+    background: rgba(250, 239, 239, 0.932);
+    
+}
+.feature-box{
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    
+}
+.h2{
+    font-weight: bold;
+    font-size: 30px;
+}
+.hero p{
+   
+    font-size: 17px;
+}
+
+.products{
+    padding: 20px 40px;
+    text-align: center;
+}
+.products h2{
+  font-weight: bold;
+  font-size: 30px;
+}
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+.product-card{
+    background: white;
+    padding: 20px;
+    transition: 0.3s
+    
+}
+.product-card:hover{
+    transform: scale(1.10)
+}
+
+.product-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.contacts{
+    background: black;
+    color: white;
+}
+.contact-content{
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+footer{
+    background: white;
+    color: black;
+    
+}
+.copyright{
+    text-align: center;
+}
+
+   
+@media(max-width:400px){
+    .nav-links{
+        flex-direction: column;
+    }
+    .feature-box{
+        flex-direction: column;
+    }
+}
+.back-to-top{
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: black;
+    color: white;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 22px;
+    z-index: 1000;
+    transition: 0 3s;
+}
+.back-to-top:hover{
+    background: gold;
+    color: black;
+    transform: scale(1.1);
+}
+
+
+
